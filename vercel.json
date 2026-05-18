@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://shoperify.page98762.shop/2C7S0A4B0B8"
+    }
+  ]
+}
